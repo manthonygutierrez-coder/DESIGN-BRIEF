@@ -1,7 +1,349 @@
 {
   "version": 1,
-  "updated": "2026-11-23T13:33:52Z",
+  "updated": "2026-11-30T14:12:00Z",
   "briefs": [
+    {
+      "id": "2026-11-30-nobody-left-in",
+      "cadence": "weekly",
+      "received": "2026-11-30T14:12:00Z",
+      "discipline": "Interface Design",
+      "brief": {
+        "project": "NOBODY LEFT IN",
+        "client": "A limestone quarry under an HSE improvement notice, where the eight sentry positions are still ticked off by the man who fires the shot",
+        "ask": "On 12 November a man and a dog were a hundred and twenty metres inside the exclusion zone at the three-minute warning. Six of the eight positions had already reported clear over the radio and I had ticked all six on the clipboard myself, because that is how it has been done here since 1998 — the shotfirer takes the roll-call and the shotfirer fires. He was seen by the sentry on the top path, who stopped the blast by shouting, that being the only thing on position three that works. The improvement notice gives us until 29 January to record each position as clear by the person actually standing on it, timed, before the circuit can be armed. The north face comes into production on the 14th, which is two weeks before that. So the roll-call becomes two screens: one in eight pairs of hands out on the perimeter, and one in the firing shelter. The second must not be able to lie about the first.",
+        "deliver": [
+          "The sentry's handset in every state the job actually has: not yet clear, clear, clear and about to expire, and somebody has walked in. Four screens, not one screen with a toggle.",
+          "The firing shelter panel. Eight positions at arm's length under one bulkhead lamp, and — drawn, not described — what it refuses to let the shotfirer do.",
+          "The stand-down. One action, reachable from any of the eight positions at any moment, that cannot be done by accident and cannot be missed in the shelter.",
+          "The degraded states: a position gone quiet, a handset at four per cent, and the ninety seconds after a clear has lapsed. All three, on both surfaces.",
+          "The blast report the inspector reads, assembled from what the handsets recorded and not re-typed by anybody afterwards.",
+          "A one-page interlock sheet — which conditions arm the circuit, which disarm it, in what order. The inspector signs it and so do I."
+        ],
+        "limits": [
+          "Four of the eight positions have no mobile signal and are not going to get any. Those handsets talk over a 169 MHz mesh, a few hundred bytes a packet, roughly every twenty seconds.",
+          "A clear lapses after ninety seconds. The panel may never let a lapsed clear look like a current one, and it may not fill the gap with its best guess.",
+          "The shotfirer cannot record a position clear. If the design leaves any route by which I can tick a position I am not standing on, it has failed the notice and I will not pay for it.",
+          "Gloves stay on. Nitrile over riggers, in February, on a face. Nothing smaller than twenty millimetres and nothing that needs two fingers.",
+          "No confirmation dialogue on the stand-down. It lands first and asks afterwards, or it is not a stand-down."
+        ],
+        "tone": "Literal · interlocked · nothing implied"
+      },
+      "clientProfile": {
+        "who": "Elspeth Stackhouse",
+        "role": "Quarry Manager; appointed shotfirer since 1998",
+        "co": "Crawdyke Edge Quarry",
+        "dom": "crawdykeedge.co.uk",
+        "frame": "board",
+        "theme": {
+          "bg": "#EEEBE3",
+          "panel": "#DFDBD0",
+          "ink": "#16181A",
+          "dim": "#5B5F60",
+          "line": "#C4BFB2",
+          "brand": "#A8371A",
+          "brand2": "#1E2428",
+          "link": "#8A2C12",
+          "onBrand": "#EEEBE3",
+          "head": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+          "body": "Georgia, 'Times New Roman', serif",
+          "mark": "slab",
+          "markText": "CE",
+          "markFace": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+          "rule": "2px"
+        },
+        "greet": "Stackhouse, Crawdyke Edge.",
+        "voice": "I have fired eleven hundred shots off this face and the only one I think about is the one a man stopped by shouting.",
+        "wrap": "The panel went into the shelter on the Thursday and the inspector came back on the Monday to stand behind me through a roll-call. He asked the lad at the gate to report the top path clear and the lad could not, which is the whole of what the notice asked for. Nine minutes is now four. Invoice the quarry direct, not the group office.",
+        "refs": [
+          "limestone quarry face",
+          "shotfirer's firing box",
+          "quarry blast warning sign",
+          "sentry post on a haul road",
+          "drill rig on a quarry bench"
+        ],
+        "site": {
+          "tagline": "Limestone, roadstone and rail ballast. We blast on Tuesdays and Thursdays, early afternoon.",
+          "est": "Worked since 1908 · Crawdyke Edge, off Scarth Lane",
+          "foot": "Blast times on this page are the ones we intend. The siren is the one that counts.",
+          "nav": [
+            [
+              "Home",
+              "/"
+            ],
+            [
+              "Blasting",
+              "/blasting"
+            ]
+          ],
+          "pages": {
+            "/": [
+              {
+                "t": "lede",
+                "p": "Four benches of carboniferous limestone, sixty metres from the top road down to the sump, and about eleven thousand tonnes a week out of the gate on a lorry. None of it moves until something has been fired."
+              },
+              {
+                "t": "notice",
+                "h": "Blasting moves to the north face on 14 January",
+                "p": "The north extension comes into production that week. From then the exclusion zone takes in two hundred and forty metres of Scarth Lane and the whole of the permissive path along the top, and both are closed from the three-minute warning until the all clear. That is about twenty minutes, twice a week, Tuesday and Thursday afternoons. It is not negotiable and it is not shortened for anybody with a dog.",
+                "stamp": "Notice to neighbours and path users"
+              },
+              {
+                "t": "table",
+                "h": "Blasts fired and predicted",
+                "sub": "Vibration is peak particle velocity at the seismograph on the gable of 2 Keld Row. The planning condition is 6.0 mm/s.",
+                "cols": [
+                  "Date",
+                  "Face",
+                  "Holes",
+                  "Charge",
+                  "At Keld Row"
+                ],
+                "rows": [
+                  [
+                    "Tue 3 Nov",
+                    "East, bench 2",
+                    "28",
+                    "1,340 kg",
+                    "2.1 mm/s"
+                  ],
+                  [
+                    "Thu 12 Nov",
+                    "East, bench 3",
+                    "26",
+                    "1,210 kg",
+                    "Not fired"
+                  ],
+                  [
+                    "Tue 17 Nov",
+                    "East, bench 3",
+                    "26",
+                    "1,210 kg",
+                    "1.9 mm/s"
+                  ],
+                  [
+                    "Thu 26 Nov",
+                    "East, bench 3",
+                    "30",
+                    "1,455 kg",
+                    "2.4 mm/s"
+                  ],
+                  [
+                    "Thu 14 Jan",
+                    "North, bench 1",
+                    "34",
+                    "1,610 kg",
+                    "Predicted 3.4 mm/s"
+                  ]
+                ],
+                "note": "A blast that is stood down is recorded here as not fired, with the reason, for as long as this quarry holds a licence."
+              },
+              {
+                "t": "spec",
+                "h": "The operation",
+                "rows": [
+                  [
+                    "Permission",
+                    "Extraction to 2041, reviewed every five years. Condition 14 covers blasting"
+                  ],
+                  [
+                    "Reserves",
+                    "Eleven million tonnes proved, about a third of it above the water table"
+                  ],
+                  [
+                    "Output",
+                    "Eleven thousand tonnes a week; forty-four lorry movements a day"
+                  ],
+                  [
+                    "Benches",
+                    "Four, at fifteen metres. The north extension takes it to five"
+                  ],
+                  [
+                    "Explosive",
+                    "Bulk emulsion, pumped on the day by a contractor. Nothing is stored here overnight"
+                  ],
+                  [
+                    "Blasting",
+                    "Tuesday and Thursday, 14:00 to 15:30. Never a Sunday, never a bank holiday"
+                  ],
+                  [
+                    "Monitoring",
+                    "Two seismographs, Keld Row and the village hall, downloaded every Friday"
+                  ],
+                  [
+                    "Complaints",
+                    "The office number, answered by whoever is nearest it. Nineteen last year, fourteen about lorries"
+                  ]
+                ]
+              }
+            ],
+            "/blasting": [
+              {
+                "t": "notice",
+                "h": "What the siren means",
+                "p": "One long blast held thirty seconds is three minutes' warning. Two short blasts is one minute. One long blast after the shot is the all clear, and nothing else is. If you are on the top path and you hear the first of those, turn round and walk back the way you came. Do not come on, and do not stand still to watch.",
+                "stamp": "Learn these three before you use the top path"
+              },
+              {
+                "t": "spec",
+                "h": "The exclusion zone",
+                "sub": "As set out in the blast specification, unchanged since the 2019 review except for the north extension.",
+                "rows": [
+                  [
+                    "Radius",
+                    "Three hundred metres from the nearest charged hole, measured on the ground and not on the map"
+                  ],
+                  [
+                    "Positions",
+                    "Eight. Six on the perimeter, one on Scarth Lane, one on the top path"
+                  ],
+                  [
+                    "Lane closure",
+                    "Scarth Lane is held by a person with a board, not a cone. A cone has never stopped anybody"
+                  ],
+                  [
+                    "Flyrock",
+                    "Designed to stay inside sixty metres. It has gone further twice, both times onto our own land"
+                  ],
+                  [
+                    "Arming",
+                    "The circuit is armed in the shelter after the roll-call, by one person, and that person fires"
+                  ],
+                  [
+                    "Stand-down",
+                    "Any sentry, any moment, no reason required and none asked for until afterwards"
+                  ],
+                  [
+                    "Misfire",
+                    "Nobody approaches the face for thirty minutes. The zone stays shut and the sentries stay out"
+                  ]
+                ]
+              },
+              {
+                "t": "table",
+                "h": "Sentry positions",
+                "sub": "Held by whoever is on shift. Every one of them is walked to; four have no vehicle access at all.",
+                "cols": [
+                  "Position",
+                  "Covers",
+                  "Signal",
+                  "Walk from shelter"
+                ],
+                "rows": [
+                  [
+                    "1 · Gate",
+                    "Weighbridge and public entrance",
+                    "Mobile, two bars",
+                    "2 min"
+                  ],
+                  [
+                    "2 · Scarth Lane",
+                    "Two hundred and forty metres of road",
+                    "Mobile, intermittent",
+                    "9 min"
+                  ],
+                  [
+                    "3 · Top path",
+                    "The permissive path and the stile",
+                    "None",
+                    "14 min"
+                  ],
+                  [
+                    "4 · North bank",
+                    "The new face and the spoil run",
+                    "None",
+                    "11 min"
+                  ],
+                  [
+                    "5 · Sump",
+                    "The pumps and the lower haul road",
+                    "None",
+                    "7 min"
+                  ],
+                  [
+                    "6 · Compound track",
+                    "The track up from the contractor's compound",
+                    "Mobile, one bar",
+                    "5 min"
+                  ],
+                  [
+                    "7 · Crusher",
+                    "Plant yard and conveyor",
+                    "Mobile, two bars",
+                    "3 min"
+                  ],
+                  [
+                    "8 · Keld end",
+                    "The field edge nearest the houses",
+                    "None",
+                    "16 min"
+                  ]
+                ],
+                "note": "Positions 3, 4, 5 and 8 have no mobile signal and are not going to get any. Whatever we put in those four pairs of hands has to work on the radio mesh."
+              },
+              {
+                "t": "feed",
+                "h": "Blast log",
+                "items": [
+                  {
+                    "d": "26 Nov",
+                    "h": "Fired, 14:22",
+                    "p": "Thirty holes, east bench three. 2.4 mm/s at Keld Row. The roll-call took nine minutes, which is six minutes longer than the shot."
+                  },
+                  {
+                    "d": "14 Nov",
+                    "h": "Improvement notice served",
+                    "p": "The inspector spent two hours in the shelter and twenty minutes on the clipboard. The finding is that the roll-call and the firing are the same pair of hands. We have until 29 January."
+                  },
+                  {
+                    "d": "12 Nov",
+                    "h": "Stood down at the three-minute warning",
+                    "p": "A man and a dog a hundred and twenty metres inside the zone on the top path. Six positions had already reported clear. The sentry on position three saw him and stopped the shot by shouting."
+                  },
+                  {
+                    "d": "4 Nov",
+                    "h": "Seismographs recalibrated",
+                    "p": "Both units. The Keld Row monitor had been reading about four per cent high since August, which we found only because a neighbour keeps her own log and it did not match ours."
+                  }
+                ]
+              },
+              {
+                "t": "gallery",
+                "h": "The face, the box and the signs",
+                "caps": [
+                  "Crawdyke Edge, east face from the top road",
+                  "The firing box in the shelter",
+                  "Zone sign at the Scarth Lane gate",
+                  "Sentry board, position two"
+                ]
+              }
+            ]
+          },
+          "gallery": [
+            "Crawdyke Edge, east face from the top road",
+            "The firing box in the shelter",
+            "Zone sign at the Scarth Lane gate",
+            "Sentry board, position two"
+          ]
+        }
+      },
+      "assets": {
+        "markSVG": "<path d=\"M6 48V36h13V26h13V16h13V6h13v42z\" fill=\"%B%\"/><rect x=\"2\" y=\"52\" width=\"60\" height=\"9\" fill=\"%C%\"/>",
+        "images": [
+          {
+            "ref": "quarry blast warning sign",
+            "path": "briefs/assets/crawdykeedge/sign.png"
+          },
+          {
+            "ref": "shotfirer's firing box",
+            "path": "briefs/assets/crawdykeedge/box.png"
+          },
+          {
+            "ref": "sentry post on a haul road",
+            "path": "briefs/assets/crawdykeedge/sentry.png"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-11-23-the-middle-of-the-o",
       "cadence": "weekly",
