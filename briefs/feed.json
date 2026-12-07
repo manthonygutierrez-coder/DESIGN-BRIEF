@@ -1,7 +1,254 @@
 {
   "version": 1,
-  "updated": "2026-11-30T14:12:00Z",
+  "updated": "2026-12-07T14:19:16Z",
   "briefs": [
+    {
+      "id": "2026-12-07-block-and-case",
+      "cadence": "weekly",
+      "received": "2026-12-07T14:19:16Z",
+      "discipline": "3D & Asset",
+      "brief": {
+        "project": "BLOCK AND CASE",
+        "client": "A potbank whose master moulds are plaster, and the man who cut them is dead",
+        "ask": "A hotel group has ordered the 1958 Ravensholme pattern back into production: eleven thousand pieces, first delivery September, and the pattern has not been made here since 1994. A shape in this trade survives as a case — the plaster master a working mould is cast from — and the case for the No. 4 jug came out of service on 24 November with two moulds left in it. Jack Dearnley cut every block and case in this building between 1961 and August, when he died, and nobody left here can cut a block. So the six shapes have to be modelled instead, at the size they are before the fire takes an eighth off them, and printed as cases we can pour working moulds from. The trade list is reprinted at the same time and none of the six will exist as a finished piece until June, so every photograph on it is a render.",
+        "deliver": [
+          "Six shapes modelled as master models — No. 4 jug, No. 2 jug, 6-cup teapot, open sugar, slop bowl, 9 in. plate — each at 112.5 per cent of finished size",
+          "Each master divided into a block-and-case set: two parts for the plate and the sugar, three plus a spare for the jugs and the teapot, with natches sited and every face drafted",
+          "Watertight STL per mould part for the resin printer: 180 × 180 × 250 mm bed, nothing thinner than 4 mm in the wall",
+          "The slop bowl reconstructed from the 1958 catalogue plate and a works drawing, with everything invented marked in a second colour on the model",
+          "One plaster material and one glaze material, each with a biscuit and a glazed variant, used on all six shapes",
+          "One camera and light rig delivered as a scene file; every shape and every mould set shot on it",
+          "Trade-list renders: three views of each shape at 2400 px, plus a 600 px thumbnail cut from the same render rather than resized from it",
+          "A 1:1 section plate of the No. 4 jug giving wall thickness at lip, belly and foot, for the works file",
+          "glTF of the six finished shapes for the ordering page, under 1.5 MB each"
+        ],
+        "limits": [
+          "Every master is modelled at 112.5 per cent. The shrinkage in this body is 12.5 per cent and has been since it was reformulated in 1981. Model a jug at the size it is meant to come out and it leaves the glost kiln short, eleven thousand times, and we find out in September.",
+          "No undercuts, and no face drafted at less than three degrees. A model that cannot leave its mould is a drawing.",
+          "The No. 4 jug handle is pulled by hand and it is not symmetrical. If you mirror it to save an afternoon I will see it on the first cast, because I have been looking at that handle for thirty-one years.",
+          "The list is printed in two colours on an uncoated stock. A render that depends on a highlight or a reflection comes back from the printer as a grey smear, and we pay for the plates either way.",
+          "Nothing in frame but the piece and the mould. No linen, no slate, no sprig of anything, no hand holding the jug."
+        ],
+        "tone": "Exact · plain · unsentimental"
+      },
+      "clientProfile": {
+        "who": "Freda Boothman",
+        "role": "Mould Shop Foreman",
+        "co": "Ravensholme Pottery",
+        "dom": "ravensholmepottery.co.uk",
+        "frame": "shop",
+        "theme": {
+          "bg": "#F5F2EA",
+          "panel": "#E8E3D6",
+          "ink": "#1F241F",
+          "dim": "#6B6F66",
+          "line": "#D2CCBC",
+          "brand": "#2C4A3B",
+          "brand2": "#9C3A24",
+          "link": "#2C4A3B",
+          "onBrand": "#F5F2EA",
+          "head": "'Instrument Serif', Georgia, serif",
+          "body": "Georgia, 'Times New Roman', serif",
+          "mark": "stack",
+          "markText": "R",
+          "markFace": "Georgia, serif"
+        },
+        "greet": "Freda Boothman, Ravensholme mould shop.",
+        "voice": "Jack signed the back of that case in 1958 and when it goes there is nothing left in this building to copy.",
+        "wrap": "The cases came off the printer on the Thursday and we poured the first working mould for the No. 4 jug on the Friday. It cast. The handle is his handle, which I did not expect and have not entirely got over. The section plate is pinned up in the mould shop where the shrinkage card used to be. Invoice the works, thirty days, and it will go out with the Friday run.",
+        "refs": [
+          "plaster mould store shelves",
+          "jug cast in biscuit clay",
+          "block mould halves parted",
+          "bottle kiln brickwork",
+          "slip casting bench"
+        ],
+        "site": {
+          "tagline": "Fine earthenware from the Ravensholme bank since 1889.",
+          "est": "Est. 1889 · Clough Street, Ravensholme",
+          "foot": "Seconds sold at the works gate, Fridays, cash.",
+          "nav": [
+            [
+              "Home",
+              "/"
+            ],
+            [
+              "The 1958 pattern",
+              "/pattern"
+            ]
+          ],
+          "pages": {
+            "/": [
+              {
+                "t": "lede",
+                "p": "Six shapes, about four thousand working moulds poured a year, and a pattern we stopped making in 1994 going back on the fire in September."
+              },
+              {
+                "t": "notice",
+                "h": "The 1958 pattern returns in September 2027",
+                "p": "Eleven thousand pieces, ordered against a jug somebody's mother owns. It is being reinstated from new master models rather than from the old cases, because the cases are plaster, they are sixty-eight years old, and the man who cut them is not here to cut them again. Merchants wanting the pattern on the September list should write to the works before 30 January.",
+                "stamp": "Notice to the trade"
+              },
+              {
+                "t": "spec",
+                "h": "The works",
+                "rows": [
+                  [
+                    "Body",
+                    "Fine earthenware. Biscuit at 1,140 °C, glost at 1,060 °C"
+                  ],
+                  [
+                    "Shrinkage",
+                    "12.5 per cent, model to glazed ware. Unchanged since the body was reformulated in 1981"
+                  ],
+                  [
+                    "Making",
+                    "Slip cast and jiggered. Nothing in this building is pressed"
+                  ],
+                  [
+                    "Moulds",
+                    "Plaster of Paris, poured here, about four thousand a year"
+                  ],
+                  [
+                    "Mould life",
+                    "Eighty casts. Then it goes in the plaster bin and we pour another off the case"
+                  ],
+                  [
+                    "Case life",
+                    "Thirty working moulds, give or take the shape"
+                  ],
+                  [
+                    "Decorating",
+                    "Underglaze transfer, laid by hand. Two people do all of it"
+                  ],
+                  [
+                    "Firings",
+                    "Biscuit Tuesday, glost Friday, since the tunnel kiln went in"
+                  ]
+                ]
+              },
+              {
+                "t": "feed",
+                "h": "From the mould shop",
+                "items": [
+                  {
+                    "d": "24 Nov 2026",
+                    "h": "No. 4 jug case withdrawn",
+                    "p": "Two working moulds left in it and a chip off the lip seam that would have printed on the ware. We have stopped it before it costs us a run."
+                  },
+                  {
+                    "d": "3 Nov 2026",
+                    "h": "Eleven thousand pieces ordered for September",
+                    "p": "The pattern has not been made here since 1994. We said yes before we checked the cases, which is the kind of thing you do once."
+                  },
+                  {
+                    "d": "18 Aug 2026",
+                    "h": "Jack Dearnley",
+                    "p": "Modelmaker here from 1961. He cut every block and every case in this building and wrote none of it down."
+                  }
+                ]
+              }
+            ],
+            "/pattern": [
+              {
+                "t": "table",
+                "h": "The pattern, as it goes back",
+                "cols": [
+                  "Shape",
+                  "Capacity",
+                  "Mould parts",
+                  "Case"
+                ],
+                "rows": [
+                  [
+                    "No. 4 jug",
+                    "1 pt 4 fl oz",
+                    "Three and a spare",
+                    "Withdrawn 24 Nov 2026"
+                  ],
+                  [
+                    "No. 2 jug",
+                    "12 fl oz",
+                    "Three and a spare",
+                    "Two working moulds remaining"
+                  ],
+                  [
+                    "Teapot, 6 cup",
+                    "2 pt",
+                    "Four and a spare",
+                    "Cracked through the spout seam"
+                  ],
+                  [
+                    "Sugar, open",
+                    "—",
+                    "Two",
+                    "Sound"
+                  ],
+                  [
+                    "Slop bowl",
+                    "—",
+                    "Two",
+                    "Lost. Last recorded in the store in 1986"
+                  ],
+                  [
+                    "Plate, 9 in.",
+                    "—",
+                    "Two",
+                    "Sound, worn at the rim"
+                  ]
+                ],
+                "note": "Capacities are to the brim and are the 1958 figures. We have not remeasured them and we are not going to correct them."
+              },
+              {
+                "t": "notice",
+                "h": "Every photograph on this page is a render",
+                "p": "Nothing in the 1958 pattern exists as a finished piece in this building. There are four jugs in the office cabinet, none of them ours to break, and the first cast off the new cases is due in June. What you are looking at was modelled from the masters the cases are being printed from, which is the nearest thing to the truth we have until then.",
+                "stamp": "Stated plainly, so nobody finds it out later"
+              },
+              {
+                "t": "spec",
+                "h": "Ordering",
+                "rows": [
+                  [
+                    "Trade minimum",
+                    "Six of any shape. We will not break a six"
+                  ],
+                  [
+                    "Lead time",
+                    "Ten weeks on the reinstated pattern, four on everything else"
+                  ],
+                  [
+                    "Decoration",
+                    "Pattern 1958 as drawn. We are not taking requests on the colour"
+                  ],
+                  [
+                    "Seconds",
+                    "Works gate, Fridays, cash, no listing"
+                  ],
+                  [
+                    "Carriage",
+                    "Straw and a crate, charged on. Or collect from Clough Street"
+                  ],
+                  [
+                    "Price",
+                    "On the September list, and not before it"
+                  ]
+                ]
+              }
+            ]
+          },
+          "gallery": [
+            "Mould store, top floor",
+            "No. 4 jug, biscuit",
+            "Case for the 9 in. plate",
+            "Slip bench"
+          ]
+        }
+      },
+      "assets": {
+        "markSVG": "<rect x=\"6\" y=\"10\" width=\"23\" height=\"44\" fill=\"%B%\"/><rect x=\"35\" y=\"10\" width=\"23\" height=\"44\" fill=\"%B%\"/><circle cx=\"29\" cy=\"32\" r=\"6\" fill=\"%B%\"/><circle cx=\"41\" cy=\"32\" r=\"6\" fill=\"%C%\"/>"
+      }
+    },
     {
       "id": "2026-11-30-nobody-left-in",
       "cadence": "weekly",
