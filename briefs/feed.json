@@ -1,7 +1,213 @@
 {
   "version": 1,
-  "updated": "2026-12-07T14:19:16Z",
+  "updated": "2026-12-14T14:19:29Z",
   "briefs": [
+    {
+      "id": "2026-12-14-true-to-the-axis",
+      "cadence": "weekly",
+      "received": "2026-12-14T14:19:29Z",
+      "discipline": "Illustration",
+      "brief": {
+        "project": "TRUE TO THE AXIS",
+        "client": "A fruit collection with a felling date on it and nine cultivars that grow nowhere else",
+        "ask": "A quarantine beetle was confirmed in a field maple on our eastern boundary on 14 October, and the demarcated zone the notice draws takes in forty-one of our trees. Nine of those are the only known tree of their cultivar — Pennardine Codling, Gwenog Pearmain, Clodock Sweet and six others that are held here and in no other collection in the country. Felling begins on 9 February and there is no appeal against a plant health notice. We have cut graftwood and most of it will probably take, but a graft does not fruit for seven years and what it sets in its first three crops is not typical of the cultivar, so a painted plate is the only description of these fruit that anybody will have before about 2036. This October's picking is in the cold store at three and a half degrees and the russets are already going soft at the eye. We need the plates painted from that fruit, in the order the fruit is failing, and finished while there is still fruit to paint from.",
+        "deliver": [
+          "Fourteen pomological plates, 297 x 210 mm at final size, one cultivar to a plate: the fruit from the stalk, the fruit from the eye, one fruit cut true through the axis, and a single leaf taken off the fruiting spur",
+          "Three perry pears on one comparative plate at size — Pennardine Red, Thornhollow and the unnamed tree in row nine — since they are told apart by stalk length and where the stalk sits in the cavity and by nothing else",
+          "A lenticel study at four times size for the three russets, which have been confused with one another in print since 1898 and will be again if these plates do not settle it",
+          "Winter habit drawings of all nine single-tree cultivars, whole tree, from the north, before 9 February. Habit is the one thing the graftwood does not carry",
+          "Line versions of the fourteen plates, keyed to accession numbers, for the plant health record and the county archive",
+          "The painted originals, flat and unmounted, with the colour notes and the specimen's accession number on the reverse of each sheet"
+        ],
+        "limits": [
+          "Painted from the fruit in front of you, within forty-eight hours out of the store. After that the ground colour yellows and the russeting lifts, and the plate records the cold store rather than the apple.",
+          "A typical fruit, not the best one in the crate, and we pick it together. The largest apple on the tree makes a sales catalogue, not a record. If the specimen carries a bruise then the bruise is on the plate.",
+          "Cut true through the axis, stalk to eye, so the five locules come out symmetrical. Five degrees off and the core reads as open when it is closed, and somebody will graft on the strength of it.",
+          "Colour matched against the RHS chart in north light, and the chart number written on the sheet. Not matched to the plate next to it.",
+          "No shadow, no reflection, nothing underneath the fruit. The fruit sits on the paper. Anything on the sheet that is not the specimen is competing with it.",
+          "No compositing. A plate shows the fruit it was painted from, and if two specimens were needed to show the thing then both are drawn and both accession numbers go on the sheet."
+        ],
+        "tone": "Pomological · exact · running out"
+      },
+      "clientProfile": {
+        "who": "Branwen Tolley",
+        "role": "Collection Curator",
+        "co": "Pennardine Orchard Collection",
+        "dom": "pennardine.org.uk",
+        "frame": "paper",
+        "voice": "The graftwood will take or it will not, and either way the plates are what the collection is after February.",
+        "refs": [
+          "apple cut through the axis",
+          "cold store crate of apples",
+          "perry pear tree in winter",
+          "plant health notice on a gate",
+          "RHS colour chart fan"
+        ],
+        "site": {
+          "tagline": "Three hundred and twelve trees, two hundred and six cultivars, nine acres at Pennardine.",
+          "nav": [
+            [
+              "Home",
+              "/"
+            ],
+            [
+              "What comes down",
+              "/felling"
+            ]
+          ],
+          "pages": {
+            "/": [
+              {
+                "t": "lede",
+                "p": "Two hundred and six cultivars of apple, perry pear and cider fruit, most of them Marches varieties and several of them held here and nowhere else. We are a record, not an attraction. There is no tea room and the ground is wet from October."
+              },
+              {
+                "t": "notice",
+                "h": "Plant health notice PH/2026/4471",
+                "p": "A quarantine pest was confirmed on the eastern boundary on 14 October. Every host tree inside the demarcated zone is to be felled and chipped on site from 9 February. That is forty-one of ours, nine of them the only known tree of their cultivar. There is no appeal, and nothing may be replanted inside the zone for four years.",
+                "stamp": "Served 29 October 2026"
+              },
+              {
+                "t": "spec",
+                "h": "The collection",
+                "rows": [
+                  [
+                    "Planted",
+                    "1974, into nine acres of worn-out cider orchard"
+                  ],
+                  [
+                    "Trees",
+                    "Three hundred and twelve"
+                  ],
+                  [
+                    "Cultivars",
+                    "Two hundred and six, nine of them on one tree only"
+                  ],
+                  [
+                    "Rootstock",
+                    "MM106 and seedling pear. Nothing dwarfing"
+                  ],
+                  [
+                    "Fruit held",
+                    "Picked October, cold store at 3.5 °C, gone by February"
+                  ],
+                  [
+                    "Staff",
+                    "Two, both part-time, one of them unpaid"
+                  ],
+                  [
+                    "Open",
+                    "By arrangement, and not in the fortnight of the picking"
+                  ],
+                  [
+                    "Inside the zone",
+                    "Forty-one trees, felled from 9 February 2027"
+                  ]
+                ]
+              }
+            ],
+            "/felling": [
+              {
+                "t": "table",
+                "h": "The nine that go with the trees",
+                "cols": [
+                  "Accession",
+                  "Cultivar",
+                  "Last recorded crop",
+                  "Graftwood cut"
+                ],
+                "rows": [
+                  [
+                    "A/0031",
+                    "Pennardine Codling",
+                    "2026, 14 kg",
+                    "Forty sticks"
+                  ],
+                  [
+                    "A/0044",
+                    "Gwenog Pearmain",
+                    "2026, 6 kg",
+                    "Twenty-two sticks"
+                  ],
+                  [
+                    "A/0058",
+                    "Clodock Sweet",
+                    "2025, a dozen fruit",
+                    "Nine sticks"
+                  ],
+                  [
+                    "A/0071",
+                    "Hoar's Late Russet",
+                    "2026, 19 kg",
+                    "Forty sticks"
+                  ],
+                  [
+                    "A/0102",
+                    "Munsley Beauty",
+                    "2024, nothing since",
+                    "Eleven sticks"
+                  ],
+                  [
+                    "P/0009",
+                    "Pennardine Red, perry",
+                    "2026, 60 kg",
+                    "Thirty-one sticks"
+                  ],
+                  [
+                    "P/0014",
+                    "Thornhollow, perry",
+                    "2026, 40 kg",
+                    "Eighteen sticks"
+                  ],
+                  [
+                    "U/0003",
+                    "Unnamed, row nine, bottom",
+                    "2026, 3 kg",
+                    "Six sticks"
+                  ]
+                ],
+                "note": "Eight of the nine are listed. The ninth is a seedling we have never been able to name and we are not going to name it now to make the table tidy. The other thirty-two trees in the zone exist elsewhere and are being recorded in less detail."
+              },
+              {
+                "t": "spec",
+                "h": "What the graftwood does not carry",
+                "rows": [
+                  [
+                    "Habit",
+                    "The shape of the tree. A graft on MM106 is a different tree"
+                  ],
+                  [
+                    "Age",
+                    "Fifty-two years on their own roots, in this soil"
+                  ],
+                  [
+                    "First crop",
+                    "Not typical of the cultivar for three crops after it starts"
+                  ],
+                  [
+                    "Timing",
+                    "Seven years to the first fruit, nine to a dependable one"
+                  ],
+                  [
+                    "Standing in for all of it",
+                    "Fourteen plates, painted from this October's fruit"
+                  ]
+                ]
+              },
+              {
+                "t": "notice",
+                "h": "We cannot give you graftwood this winter",
+                "p": "Moving host material out of the demarcated zone is prohibited under the notice until 2031. What we cut went to the national collection under licence and nowhere else. Asking at the gate puts that licence at risk, and the answer is no.",
+                "stamp": "Condition 6 of PH/2026/4471"
+              }
+            ]
+          }
+        }
+      },
+      "assets": {
+        "markSVG": "<rect x=\"30\" y=\"6\" width=\"4\" height=\"12\" rx=\"2\" fill=\"%C%\"/><path d=\"M35 9l15-4-5 13z\" fill=\"%C%\"/><circle cx=\"32\" cy=\"38\" r=\"22\" fill=\"%B%\"/><path d=\"M32 28l7 10-7 10-7-10z\" fill=\"%C%\"/><rect x=\"31\" y=\"16\" width=\"2\" height=\"44\" fill=\"%G%\"/>"
+      }
+    },
     {
       "id": "2026-12-07-block-and-case",
       "cadence": "weekly",
